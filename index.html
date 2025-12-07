@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Кабинет</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="info">
+        Управление: WASD - движение, мышь - поворот камеры, пробел - вверх, Shift - вниз
+    </div>
+    <div id="controls">
+        <button id="upLightBtn" onclick="toggleUpLight()">Верхний свет: Вкл</button>
+        <button id="lampLightBtn" onclick="toggleLampLight()">Светильник: Вкл</button>
+        <button id="windowLightBtn" onclick="toggleWindowLight()">Свет из окна: Вкл</button>
+        <button onclick="changeTexture()">Сменить текстуру стола</button>
+        <button onclick="resetCamera()">Сброс камеры</button>
+        <button id="wireframeBtn" onclick="toggleWireframe()">Каркас: Выкл</button>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.132.2/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
